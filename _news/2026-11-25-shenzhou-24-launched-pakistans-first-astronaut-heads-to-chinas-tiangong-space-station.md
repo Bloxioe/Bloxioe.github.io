@@ -1,7 +1,7 @@
 ---
 title: "Shenzhou-24 Launched: Pakistan's First Astronaut Heads to China's
   Tiangong Space Station"
-image: /assets/uploads/china-launches-shenzhou-24-mission.png
+image: https://ichef.bbci.co.uk/news/800/cpsprodpb/236d/live/4e3670b0-e87e-11f1-98e2-c97dce6bef0d.jpg.webp
 image_alt: A rocket lifting off into the sky during a crewed space mission launch.
 description: China has launched Shenzhou-24 with Pakistani astronaut Muhammad
   Zeeshan Ali on board. Here is what happened, who is on the crew, and why this

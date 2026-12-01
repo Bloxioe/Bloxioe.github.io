@@ -1,6 +1,6 @@
 ---
 title: Japan Unveils Lunar Rover Prototype for Upcoming Moon Water Mission
-image: /assets/images/blog/japan-lunar-rover.jpg
+image: https://cdnx.premiumread.com/?url=https://www.japantimes.co.jp/japantimes/uploads/images/2026/11/26/576062.jpg&q=100&f=webp&t=1.55
 image_alt: Editorial illustration of a compact lunar rover exploring shadowed
   craters near the Moon's south pole in search of ice.
 description: Exploring how Japan's newly unveiled lunar rover prototype aims to

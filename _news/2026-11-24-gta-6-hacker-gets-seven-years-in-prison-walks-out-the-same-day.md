@@ -1,6 +1,6 @@
 ---
 title: GTA 6 Hacker Gets Seven Years in Prison, Walks Out the Same Day
-image: /assets/uploads/gta-6-hacker-sentenced-seven-years.png
+image: https://www.geo.tv/assets/uploads/updates/2026-11-25/692624_7155408_updates.jpg
 image_alt: Digital security concept showing code on a dark screen, representing
   the GTA 6 hacking case and cybercrime sentencing.
 description: The Lapsus$ member behind the GTA 6 leak has been sentenced to

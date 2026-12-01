@@ -1,6 +1,6 @@
 ---
 title: Pakistan PM Sharif to Visit Russia This Week for Talks with President Putin
-image: /assets/images/blog/pakistan-russia-diplomacy.jpg
+image: https://media.assettype.com/gulfnews/2026-12-01/aych4ucf/Prime-Minister-Muhammad-Shehbaz-Sharif?w=640&auto=format,compress&fit=max
 image_alt: Editorial illustration representing diplomatic talks and bilateral
   cooperation between Pakistan and Russia.
 description: Exploring Pakistani Prime Minister Shehbaz Sharif's scheduled visit

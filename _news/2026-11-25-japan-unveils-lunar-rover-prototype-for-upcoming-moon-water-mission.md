@@ -51,7 +51,7 @@ Because sunlight never reaches the bottom of many polar craters, the prototype r
 Building a machine that survives sharp crater slopes and brutal temperature swings is no small feat. Drawing on lessons from recent lunar landing milestones and automotive robotics partnerships, the prototype focuses on practical durability:
 
 - **High-traction suspension** — Flexible wheels and independent suspension keep the rover moving through fine, powdery moon dust without getting stuck
-- **Autonomous hazard navigation** — Onboard sensors detect rocks and steep drop-offs in real time, even when communication delays occur
+- **Autonomous hazard navigation** — Onboard sensors detect rocks and steep drop-offs in real time, even when communication delays occur (since Earth–Moon light travel takes about 1.28 seconds one way regardless of data rate, though higher bandwidth still speeds up full-file transfers)
 - **Compact payload bay** — Lightweight instruments analyze soil moisture content on the spot rather than hauling heavy samples back
 
 ## Looking ahead to the lunar frontier
